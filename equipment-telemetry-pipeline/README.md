@@ -428,17 +428,3 @@ cdk synth --context account=123456789 --context region=us-east-1
 
 ---
 
-## Cost Estimate
-
-With **free tier** active, the total cost for a one-day demo run is approximately **$0–$1**:
-
-- Kinesis: ~$0.36/day per shard (not free after 12 months, free in first year)
-- Lambda: Free (well under 1M requests)
-- DynamoDB: Free (under 25 GB)
-- S3: Free (under 5 GB)
-- SNS/SQS: Free (under 1M each)
-- RDS db.t3.micro: Free (750 hrs/month, first 12 months)
-- SageMaker ml.t3.medium: ~$0.05/job (under free tier for first 2 months)
-- CloudWatch: Free tier included
-
-**Run `./scripts/05_cleanup.sh` immediately after your demo to avoid ongoing charges.**
