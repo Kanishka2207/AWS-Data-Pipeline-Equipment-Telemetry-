@@ -1,4 +1,4 @@
-# Equipment Telemetry Pipeline 🏭
+# Equipment Telemetry Pipeline
 
 > **End-to-end serverless data pipeline on AWS** integrating Kinesis, Lambda, S3, DynamoDB, RDS, SNS, SQS, and CloudWatch — with a Snowflake ELT layer and SageMaker-based data correction job — simulating real-time industrial equipment telemetry ingestion, quality validation, and automated alerting.
 
