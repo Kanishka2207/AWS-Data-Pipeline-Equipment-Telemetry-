@@ -1,0 +1,6 @@
+# Root requirements – install for local development and producer script
+boto3>=1.26.0
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.11.0
+pg8000>=1.30.0

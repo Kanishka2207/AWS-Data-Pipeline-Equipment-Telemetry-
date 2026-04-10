@@ -1,0 +1,2 @@
+# boto3 is pre-installed in Lambda runtime – listed for local dev only
+boto3>=1.26.0
